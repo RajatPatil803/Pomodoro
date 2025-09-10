@@ -1,0 +1,39 @@
+/* styles.css */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #f4f4f9;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+#pomodoro-app {
+  text-align: center;
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+#timer {
+  font-size: 3em;
+  margin: 20px 0;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 5px;
+  font-size: 1em;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background: #ff6b6b;
+  color: white;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #ff3b3b;
+}
